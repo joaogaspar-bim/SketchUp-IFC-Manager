@@ -28,15 +28,490 @@
           "entidade": "esforco",
           "preservar_fontes_atuais": true,
           "dados": {
-            "corte_em": "2026-11-02T16:05:47.848Z",
+            "corte_em": "2026-12-15T13:28:51.007+00:00",
+            "metodo": "Intervalos entre eventos com lacunas de até 5, 15 ou 30 minutos. União das sobreposições por projeto. Dias em America/Sao_Paulo. Sessões Claude originais substituem cópias importadas; agentes guardian excluídos. Horas são estimativa de atividade assistida documentada, não apontamento humano. As horas de 15 minutos são a referência. Períodos compartilhados/contextuais ficam fora do total exclusivo. União das sobreposições por grupo; sem conversão de Git em horas.\n\nAtualização de 02/11/2026: intervalos entre eventos com lacunas de até 5/15/30 minutos, união por grupo e dia. A fotografia aprovada até 2026-10-26T22:46:35.675Z foi preservada; foram acrescentados somente intervalos posteriores ao seu corte, sem somar fotografias. Não houve conversão de datas Git em horas.",
+            "cobertura": "Levantamento parcial de sessões Claude originais e Codex selecionadas; cópias importadas e agentes guardian excluídos. Atividade assistida inclui implementação, investigação, documentação, gestão técnica e espera por ferramentas.\n\nComplemento em metadados de sessões Codex e Claude: caminhos estruturados, repositório da sessão e timestamps. Autoria humana não comprovada. Atividade assistida parcial, não jornada de trabalho. Fontes adicionais e intervalos: C:\\Users\\João Gaspar TotalCAD\\Documents\\sistema\\tmp\\conferencia-teste-20261030\\horas-17-20261030/eventos-adicionais-20261102.json. Sessões importadas duplicadas e subagentes excluídos. Turnos sem atribuição segura não integram as horas principais.\r\n03/12/2026: auditoria das contas Supabase e das 19 fichas. Evento compartilhado identificado e intervalos documentados, autoria declarada de Joao #AA03017, sem rateio. Nenhuma ficha nem vinculo de infraestrutura alterado.\nsupabase-horas-conciliacao-integral-20261203: eventos completos do chat, bancos, fichas e vínculos Supabase; João #AA03017; união dos intervalos e conciliação de sobreposições; fontes anteriores e histórico preservados. Corte 2026-12-03T20:50:46.935Z\nsupabase-horas-pos-corte-20261203: continuação após 17h50 e conferência; João #AA03017; intervalo anterior preservado e somente incremento não sobreposto. Corte 2026-12-03T22:07:30.875Z\r\nsupabase-horas-total-pendencias-20261203: total, autoria, vínculos e pendências deste chat conferidos; João #AA03017; um evento compartilhado sem somar cópias. Corte 2026-12-03T22:16:24.484Z\r\ntotal-chat-com-testes-outros-20261203: total, autoria João #AA03017 e 19 projetos conferidos; um evento compartilhado sem duplicação de cópias; corte 2026-12-03T23:17:05.674Z",
+            "pendencias": "Faltam sessões ou apontamentos com data, duração e vínculo inequívoco ao Aplicativo. Faltam evidências de autoria para a discriminação por Colaborador. Reuniões, estudo e trabalho de terceiros não mensurados. Rever períodos compartilhados sem rateio presumido.\n\nComplemento: faltam registros externos às sessões, comprovação de autoria e duração dos turnos sem vínculo inequívoco. Sem novos intervalos não se presume consumo zero.\n\nResend 02/12/2026: auditoria dos 18 projetos e migração do LUTZ registradas com eventos reais, critérios 5/15/30 e autoria da Pessoa João Alberto Da Motta Gaspar #AA03017, LAPTOP-21I6OQ39. Fontes compartilhadas sem rateio e sem soma nos totais exclusivos; horas exclusivas LUTZ acrescentadas somente após exclusão de sobreposições documentadas nesta ficha. Fontes originais integrais preservadas. Contagem incremental desconhecida mantém nulo, nunca zero presumido. Eventos posteriores ao corte permanecem para próxima conciliação. A discriminação numérica por Colaborador não é alterada nesta operação; o vínculo de Pessoa está explícito nas Fontes e Dias.\n\nConciliação integral deste chat em 02/12/2026: eventos iniciais e finais recuperados até o corte da fonte; esperas explícitas e intervalos entre turnos excluídos. Identificadores anteriores preservados e fotografias parciais substituídas, sem soma da fotografia anterior. Autoria João #AA03017; vínculos compartilhados conservados sem rateio e sem alteração dos totais exclusivos. Consulta e exibição dos compartilhados validadas separadamente no Monitor. Fontes e estados anteriores preservados no histórico.\nResend: continuacao conciliada em 2026-12-02T17:55:38.363Z. Fotografias cumulativas atualizadas pelo mesmo evento_id; novas fontes acrescentadas. Sobreposicoes conhecidas de outras sessoes recalculadas, sem rateio e sem somar novamente as fotografias. Historico anterior preservado. Pessoa #AA03017, LAPTOP-21I6OQ39. Discriminacao numerica por Colaborador nao alterada.\nResend: continuacao conciliada em 2026-12-02T18:15:39.445Z. Fotografias cumulativas atualizadas pelo mesmo evento_id; novas fontes acrescentadas. Sobreposicoes conhecidas de outras sessoes recalculadas, sem rateio e sem somar novamente as fotografias. Historico anterior preservado. Pessoa #AA03017, LAPTOP-21I6OQ39. Discriminacao numerica por Colaborador nao alterada.\nResend: continuacao conciliada em 2026-12-03T18:11:31.807Z. Fotografias cumulativas atualizadas pelo mesmo evento_id; novas fontes acrescentadas. Sobreposicoes conhecidas de outras sessoes recalculadas, sem rateio e sem somar novamente as fotografias. Historico anterior preservado. Pessoa #AA03017, LAPTOP-21I6OQ39. Discriminacao numerica por Colaborador nao alterada.\nResend: continuacao conciliada em 2026-12-03T18:32:11.211Z. Fotografias cumulativas atualizadas pelo mesmo evento_id; novas fontes acrescentadas. Sobreposicoes conhecidas de outras sessoes recalculadas, sem rateio e sem somar novamente as fotografias. Historico anterior preservado. Pessoa #AA03017, LAPTOP-21I6OQ39. Discriminacao numerica por Colaborador nao alterada.\nResend: continuacao conciliada em 2026-12-03T18:48:56.680Z. Fotografias cumulativas atualizadas pelo mesmo evento_id; novas fontes acrescentadas. Sobreposicoes conhecidas de outras sessoes recalculadas, sem rateio e sem somar novamente as fotografias. Historico anterior preservado. Pessoa #AA03017, LAPTOP-21I6OQ39. Discriminacao numerica por Colaborador nao alterada.",
             "dias_locais": null,
             "primeiro_dia_local": "",
             "ultimo_dia_local": "",
             "horas_5": null,
             "horas_15": null,
-            "horas_30": null
+            "horas_30": null,
+            "dias_git": 218,
+            "primeiro_git": "2017-02-11",
+            "ultimo_git": "2026-08-25",
+            "repositorio": "C:\\Users\\João Gaspar TotalCAD\\Documents/SketchUp-IFC-Manager",
+            "historico_consultado": "Histórico Git local (não comprova máquina/autoria das horas)",
+            "primeiro_sha": "23cb97f83e36b60fc0a037ef1717e16f99f21422",
+            "ultimo_sha": "81bd79ef8f3761145c898e5d8584b5e7ba61ab74",
+            "limite_git": "Dias distintos de autoria de commits; podem incluir outros autores, máquinas e histórico anterior ao fork. Não comprovam trabalho neste desktop e não determinam horas.",
+            "observacao_git": "Fork com histórico anterior desde 2017.",
+            "dias": [
+              {
+                "dia": "2026-12-02",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 1031626,
+                "ms_15": 1031626,
+                "ms_30": 1031626,
+                "sessoes": [
+                  "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23703-6efc-76a1-8b9f-eb8e02a9a37d#auditoria-compartilhada"
+                ],
+                "evento_id": "resend-ca0fc11182fcae3292368bfd98895265e6bff57d"
+              },
+              {
+                "dia": "2026-12-02",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 266187,
+                "ms_15": 266187,
+                "ms_30": 266187,
+                "sessoes": [
+                  "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23714-30cd-79a2-b153-32f2be77fef6#auditoria-compartilhada"
+                ],
+                "evento_id": "resend-2cbdb816f1cb7eb316229e99b0758ec51f69a598"
+              },
+              {
+                "dia": "2026-12-02",
+                "grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 685190,
+                "ms_15": 685190,
+                "ms_30": 685190,
+                "sessoes": [
+                  "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl#01a236e2-5255-7b21-9ccc-dc9786d6fc65"
+                ],
+                "evento_id": "supabase-conciliado-01a236e2-5255-7b21-9ccc-dc9786d6fc65"
+              },
+              {
+                "dia": "2026-12-02",
+                "grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 15044,
+                "ms_15": 15044,
+                "ms_30": 15044,
+                "sessoes": [
+                  "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl#01a236f4-87a3-7792-9a63-be78b97ce448"
+                ],
+                "evento_id": "supabase-conciliado-01a236f4-87a3-7792-9a63-be78b97ce448"
+              },
+              {
+                "dia": "2026-12-02",
+                "grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 370818,
+                "ms_15": 370818,
+                "ms_30": 370818,
+                "sessoes": [
+                  "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl#01a23702-43d5-7ee0-991f-7ac8a073e754"
+                ],
+                "evento_id": "supabase-conciliado-01a23702-43d5-7ee0-991f-7ac8a073e754"
+              },
+              {
+                "dia": "2026-12-02",
+                "grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 3350962,
+                "ms_15": 3350962,
+                "ms_30": 3350962,
+                "sessoes": [
+                  "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl#01a2377c-0d08-7fb2-a533-19d4d2055fe4"
+                ],
+                "evento_id": "supabase-conciliado-01a2377c-0d08-7fb2-a533-19d4d2055fe4"
+              },
+              {
+                "dia": "2026-12-02",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 622173,
+                "ms_15": 622173,
+                "ms_30": 622173,
+                "sessoes": [
+                  "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a237dc-f35f-7c30-9928-fc971db9fc9d#auditoria-compartilhada"
+                ],
+                "evento_id": "resend-269e03eaf427a60f7e1d372ded0ccfeade066526"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 203902,
+                "ms_15": 203902,
+                "ms_30": 203902,
+                "sessoes": [
+                  "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23d19-40cf-7352-8618-71bcf377a7aa#auditoria-compartilhada"
+                ],
+                "evento_id": "resend-3c1ed8ab66975fc727ad14e71beaf5cf64293a30"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 1200630,
+                "ms_15": 1200630,
+                "ms_30": 1200630,
+                "sessoes": [
+                  "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23d1e-6e58-7740-b41c-66eaa708d652#auditoria-compartilhada"
+                ],
+                "evento_id": "resend-2334d54fe724e1d6ce7aa7d0bd23e7696c34993e"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 0,
+                "ms_15": 0,
+                "ms_30": 0,
+                "sessoes": [
+                  "01a23d5f-28d0-7c72-ad34-54895190c47b"
+                ],
+                "evento_id": "supabase-auditoria-final-20261203:01a23d5f-28d0-7c72-ad34-54895190c47b"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 1242581,
+                "ms_15": 1242581,
+                "ms_30": 1242581,
+                "sessoes": [
+                  "01a23d94-9754-7e30-be2d-14522d7bc9bc"
+                ],
+                "evento_id": "supabase-horas-conciliacao-integral-20261203:01a23d94-9754-7e30-be2d-14522d7bc9bc"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 428884,
+                "ms_15": 428884,
+                "ms_30": 428884,
+                "sessoes": [
+                  "01a23ded-e532-7881-b037-ccd98ce80107"
+                ],
+                "evento_id": "supabase-horas-pos-corte-20261203:01a23ded-e532-7881-b037-ccd98ce80107"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 352092,
+                "ms_15": 352092,
+                "ms_30": 352092,
+                "sessoes": [
+                  "01a23df5-8ca9-7632-a3d7-9f9374377235"
+                ],
+                "evento_id": "supabase-horas-total-pendencias-20261203:01a23df5-8ca9-7632-a3d7-9f9374377235"
+              },
+              {
+                "dia": "2026-12-03",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 286674,
+                "ms_15": 286674,
+                "ms_30": 286674,
+                "sessoes": [
+                  "01a23e2e-1c22-7481-b135-3e69a486af7e"
+                ],
+                "evento_id": "total-chat-com-testes-outros-20261203:01a23e2e-1c22-7481-b135-3e69a486af7e"
+              },
+              {
+                "dia": "2026-12-14",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 5,
+                "ms_5": 141468,
+                "ms_15": 141468,
+                "ms_30": 141468,
+                "sessoes": [
+                  "codex:01a26679-3334-7ef3-ae28-b45ad1b62860"
+                ],
+                "evento_id": "horas-sem-tela-global:01a26679-3334-7ef3-ae28-b45ad1b62860:20261214"
+              },
+              {
+                "dia": "2026-12-14",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 1,
+                "ms_5": 1095944,
+                "ms_15": 1095944,
+                "ms_30": 1095944,
+                "sessoes": [
+                  "codex:01a26679-3334-7ef3-ae28-b45ad1b62860"
+                ],
+                "evento_id": "trabalho-d0712f77d144f7e8868af38ff687b6d0ebaea3b95089243e14fa86b5a94fc887"
+              },
+              {
+                "dia": "2026-12-15",
+                "grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "atribuicao": "compartilhado",
+                "turnos": 3,
+                "ms_5": 216992,
+                "ms_15": 216992,
+                "ms_30": 216992,
+                "sessoes": [
+                  "codex:01a26679-3334-7ef3-ae28-b45ad1b62860"
+                ],
+                "evento_id": "horas-fechamento-chat:01a26679-3334-7ef3-ae28-b45ad1b62860:20261215"
+              }
+            ],
+            "fontes": [
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23703-6efc-76a1-8b9f-eb8e02a9a37d",
+                "criterio_atribuicao": "Auditoria Resend compartilhada entre os 18 projetos sem rateio; migração restrita ao LUTZ. Intervalos reais 5/15/30. Contagem incremental exclui sobreposições documentadas na mesma ficha; autoria explicitamente declarada e vínculo conferido no SISTEMA.",
+                "fonte": "Metadados de eventos Codex desta sessão; fontes locais preservadas; sem transcrição de conversas",
+                "inicio": "2026-12-02T13:48:29.952Z",
+                "ultimo_evento": "2026-12-02T14:05:41.578Z",
+                "turno": "01a23703-6efc-76a1-8b9f-eb8e02a9a37d",
+                "eventos": 446,
+                "ms_5": 1031626,
+                "ms_15": 1031626,
+                "ms_30": 1031626,
+                "evento_id": "resend-ca0fc11182fcae3292368bfd98895265e6bff57d"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23714-30cd-79a2-b153-32f2be77fef6",
+                "criterio_atribuicao": "Auditoria Resend compartilhada entre os 18 projetos sem rateio; migração restrita ao LUTZ. Intervalos reais 5/15/30. Contagem incremental exclui sobreposições documentadas na mesma ficha; autoria explicitamente declarada e vínculo conferido no SISTEMA.",
+                "fonte": "Metadados de eventos Codex desta sessão; fontes locais preservadas; sem transcrição de conversas",
+                "inicio": "2026-12-02T14:06:39.893Z",
+                "ultimo_evento": "2026-12-02T14:11:06.080Z",
+                "turno": "01a23714-30cd-79a2-b153-32f2be77fef6",
+                "eventos": 96,
+                "ms_5": 266187,
+                "ms_15": 266187,
+                "ms_30": 266187,
+                "evento_id": "resend-2cbdb816f1cb7eb316229e99b0758ec51f69a598"
+              },
+              {
+                "aplicativo_grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl",
+                "criterio_atribuicao": "Preparação da transferência e auditoria das contas dos 18 projetos; vínculos conservados, sem rateio. Fontes: transcript deste chat e registros locais da operação.",
+                "fonte": "Codex — eventos desta conversa; autoria João #AA03017 declarada pelo usuário; desktop LAPTOP-21I6OQ39.",
+                "inicio": "2026-12-02T13:12:11.693000+00:00",
+                "ultimo_evento": "2026-12-02T13:23:36.883000+00:00",
+                "turno": "01a236e2-5255-7b21-9ccc-dc9786d6fc65",
+                "eventos": 271,
+                "ms_5": 685190,
+                "ms_15": 685190,
+                "ms_30": 685190,
+                "evento_id": "supabase-conciliado-01a236e2-5255-7b21-9ccc-dc9786d6fc65"
+              },
+              {
+                "aplicativo_grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl",
+                "criterio_atribuicao": "Resposta sobre auditoria das contas Resend dos 18 projetos; vínculos conservados, sem rateio. Fontes: transcript deste chat e registros locais da operação.",
+                "fonte": "Codex — eventos desta conversa; autoria João #AA03017 declarada pelo usuário; desktop LAPTOP-21I6OQ39.",
+                "inicio": "2026-12-02T13:32:04.979000+00:00",
+                "ultimo_evento": "2026-12-02T13:32:20.023000+00:00",
+                "turno": "01a236f4-87a3-7792-9a63-be78b97ce448",
+                "eventos": 11,
+                "ms_5": 15044,
+                "ms_15": 15044,
+                "ms_30": 15044,
+                "evento_id": "supabase-conciliado-01a236f4-87a3-7792-9a63-be78b97ce448"
+              },
+              {
+                "aplicativo_grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl",
+                "criterio_atribuicao": "Coordenação da separação Resend e preparação da transferência Supabase; vínculos conservados, sem rateio. Fontes: transcript deste chat e registros locais da operação.",
+                "fonte": "Codex — eventos desta conversa; autoria João #AA03017 declarada pelo usuário; desktop LAPTOP-21I6OQ39.",
+                "inicio": "2026-12-02T13:47:05.118000+00:00",
+                "ultimo_evento": "2026-12-02T13:53:15.936000+00:00",
+                "turno": "01a23702-43d5-7ee0-991f-7ac8a073e754",
+                "eventos": 90,
+                "ms_5": 370818,
+                "ms_15": 370818,
+                "ms_30": 370818,
+                "evento_id": "supabase-conciliado-01a23702-43d5-7ee0-991f-7ac8a073e754"
+              },
+              {
+                "aplicativo_grupo": "LUTZ + EBBIM Revit Ifc Exporter + ROSA CLASH + EBBIM SketchUp Pro bsDD Classifier + SKP IFC Surface Area + EBBIM Plug-ins para Loja + SISTEMA EBBIM + ESCOLHA.EBBIM + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ABNT NBR 15965 + EBBIM SketchUp Pro Ifc Exporter + LMS + DICASDEBIM + RVT IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "C:\\Users\\João Gaspar TotalCAD\\.codex\\sessions\\2026\\12\\02\\rollout-2026-12-02T09-43-04-01a236c7-a751-77e2-8bfa-e4188d6b2b4a.jsonl",
+                "criterio_atribuicao": "Conciliação das horas deste chat e correção da leitura no SISTEMA; vínculos conservados, sem rateio. Fontes: transcript deste chat e registros locais da operação.",
+                "fonte": "Codex — eventos desta conversa; autoria João #AA03017 declarada pelo usuário; desktop LAPTOP-21I6OQ39.",
+                "inicio": "2026-12-02T16:00:06.469000+00:00",
+                "ultimo_evento": "2026-12-02T16:55:57.431000+00:00",
+                "turno": "01a2377c-0d08-7fb2-a533-19d4d2055fe4",
+                "eventos": 672,
+                "ms_5": 3350962,
+                "ms_15": 3350962,
+                "ms_30": 3350962,
+                "evento_id": "supabase-conciliado-01a2377c-0d08-7fb2-a533-19d4d2055fe4"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a237dc-f35f-7c30-9928-fc971db9fc9d",
+                "criterio_atribuicao": "Eventos cumulativos deste chat substituem a fotografia anterior pelo mesmo evento_id. Auditoria compartilhada nos 18 projetos sem rateio; migracao do LUTZ exclusiva. Intervalos documentados de outras fontes da mesma ficha e desta sessao sao unidos antes da contagem. Autoria e vinculos conferidos no SISTEMA.",
+                "fonte": "Metadados de eventos Codex desta sessão; fontes locais preservadas; sem transcrição de conversas",
+                "inicio": "2026-12-02T17:45:56.871Z",
+                "ultimo_evento": "2026-12-02T17:56:19.044Z",
+                "turno": "01a237dc-f35f-7c30-9928-fc971db9fc9d",
+                "eventos": 290,
+                "ms_5": 622173,
+                "ms_15": 622173,
+                "ms_30": 622173,
+                "evento_id": "resend-269e03eaf427a60f7e1d372ded0ccfeade066526"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23d19-40cf-7352-8618-71bcf377a7aa",
+                "criterio_atribuicao": "Eventos cumulativos deste chat substituem a fotografia anterior pelo mesmo evento_id. Destinos conferidos: ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM. Atribuicao compartilhado; compartilhados sem rateio. Intervalos documentados de outras fontes da mesma ficha e desta sessao sao unidos antes da contagem. Autoria e vinculos conferidos no SISTEMA.",
+                "fonte": "Metadados de eventos Codex desta sessão; fontes locais preservadas; sem transcrição de conversas",
+                "inicio": "2026-12-03T18:09:54.982Z",
+                "ultimo_evento": "2026-12-03T18:13:18.884Z",
+                "turno": "01a23d19-40cf-7352-8618-71bcf377a7aa",
+                "eventos": 60,
+                "ms_5": 203902,
+                "ms_15": 203902,
+                "ms_30": 203902,
+                "evento_id": "resend-3c1ed8ab66975fc727ad14e71beaf5cf64293a30"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a23703-6d98-7bf0-904e-6c3542637ea0:01a23d1e-6e58-7740-b41c-66eaa708d652",
+                "criterio_atribuicao": "Eventos cumulativos deste chat substituem a fotografia anterior pelo mesmo evento_id. Destinos conferidos: ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM. Atribuicao compartilhado; compartilhados sem rateio. Intervalos documentados de outras fontes da mesma ficha e desta sessao sao unidos antes da contagem. Autoria e vinculos conferidos no SISTEMA.",
+                "fonte": "Metadados de eventos Codex desta sessão; fontes locais preservadas; sem transcrição de conversas",
+                "inicio": "2026-12-03T18:15:34.468Z",
+                "ultimo_evento": "2026-12-03T18:35:35.098Z",
+                "turno": "01a23d1e-6e58-7740-b41c-66eaa708d652",
+                "eventos": 230,
+                "ms_5": 1200630,
+                "ms_15": 1200630,
+                "ms_30": 1200630,
+                "evento_id": "resend-2334d54fe724e1d6ce7aa7d0bd23e7696c34993e"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + EBBIM SketchUp Pro Ifc Exporter + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + Rosa + ROSA CLASH + RVT IFC Surface Area + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "Codex 01a23820-a105-7c01-8059-2045db329726; eventos-integrais-finais.json",
+                "criterio_atribuicao": "Auditoria das 19 fichas do SISTEMA quanto às contas Supabase anteriores e atual. Trabalho compartilhado pelos 18 projetos nomeados; Outros foi conferido sem substituir os vínculos conhecidos. Um evento com os mesmos intervalos nos destinos, sem rateio e sem somar cópias.",
+                "fonte": "Metadados deste turno Codex e auditoria atual do banco e da interface do SISTEMA. João declarou que os trabalhos deste desktop LAPTOP-21I6OQ39 são seus, Pessoa #AA03017.",
+                "inicio": "2026-12-03T19:26:16.375Z",
+                "ultimo_evento": "2026-12-03T19:43:03.359Z",
+                "turno": "01a23d5f-28d0-7c72-ad34-54895190c47b",
+                "eventos": 73,
+                "ms_5": 1006984,
+                "ms_15": 1006984,
+                "ms_30": 1006984,
+                "evento_id": "supabase-auditoria-final-20261203:01a23d5f-28d0-7c72-ad34-54895190c47b"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "Codex 01a23820-a105-7c01-8059-2045db329726; eventos-integrais-finais.json",
+                "criterio_atribuicao": "Conciliação integral das horas deste chat: GEO, conferências dos bancos, fichas e vínculos Supabase. Trabalho compartilhado pelos 18 projetos envolvidos na auditoria geral; preservados os vínculos conhecidos, sem rateio e sem somar cópias.",
+                "fonte": "Metadados locais dos eventos deste chat Codex; conferência dos registros existentes no banco do SISTEMA. Autoria declarada por João para os trabalhos do desktop LAPTOP-21I6OQ39, Pessoa #AA03017.",
+                "inicio": "2026-12-03T20:24:38.103Z",
+                "ultimo_evento": "2026-12-03T20:53:36.894Z",
+                "turno": "01a23d94-9754-7e30-be2d-14522d7bc9bc",
+                "eventos": 251,
+                "ms_5": 1738791,
+                "ms_15": 1738791,
+                "ms_30": 1738791,
+                "evento_id": "supabase-horas-conciliacao-integral-20261203:01a23d94-9754-7e30-be2d-14522d7bc9bc"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "Codex 01a23820-a105-7c01-8059-2045db329726; eventos.json",
+                "criterio_atribuicao": "Complemento solicitado por João após o corte das 17h50: recuperar e conciliar a conclusão anterior e registrar este complemento nos mesmos 18 projetos. Um evento compartilhado, sem rateio nem soma das cópias.",
+                "fonte": "Metadados locais dos turnos deste chat e instante documentado de preparação da gravação. Autoria de João #AA03017 declarada para o desktop LAPTOP-21I6OQ39.",
+                "inicio": "2026-12-03T22:02:10.865Z",
+                "ultimo_evento": "2026-12-03T22:09:19.749Z",
+                "turno": "01a23ded-e532-7881-b037-ccd98ce80107",
+                "eventos": 38,
+                "ms_5": 428884,
+                "ms_15": 428884,
+                "ms_30": 428884,
+                "evento_id": "supabase-horas-pos-corte-20261203:01a23ded-e532-7881-b037-ccd98ce80107"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "Codex 01a23820-a105-7c01-8059-2045db329726; eventos.json",
+                "criterio_atribuicao": "Conferência final do total deste chat e das pendências solicitadas por João. Vínculos compartilhados com os mesmos 18 projetos, sem rateio nem soma de cópias. Nenhuma fonte anterior se sobrepõe a este turno na fotografia atual do SISTEMA.",
+                "fonte": "Metadados reais deste turno, consulta direta do banco do SISTEMA, conclusões anteriores e evidências de publicação do GEO. Instante documentado da preparação desta gravação.",
+                "inicio": "2026-12-03T22:10:32.392Z",
+                "ultimo_evento": "2026-12-03T22:16:24.484Z",
+                "turno": "01a23df5-8ca9-7632-a3d7-9f9374377235",
+                "eventos": 35,
+                "ms_5": 352092,
+                "ms_15": 352092,
+                "ms_30": 352092,
+                "evento_id": "supabase-horas-total-pendencias-20261203:01a23df5-8ca9-7632-a3d7-9f9374377235"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "Codex 01a23820-a105-7c01-8059-2045db329726; eventos-conferencia.json",
+                "criterio_atribuicao": "Conferência solicitada do total final deste chat, incluindo as fichas de Testes MCP e Outros, autoria e vínculos com os 19 projetos envolvidos. Mesmo evento em todos os destinos, sem rateio e sem soma das cópias. Fontes anteriores conferidas por evento e turno; intervalos sem sobreposição nesta etapa.",
+                "fonte": "Metadados reais deste turno Codex e consulta direta do SISTEMA; início do turno disponível em segundos e instante documentado de preparação desta gravação. Não foram convertidos commits ou datas de arquivos em horas.",
+                "inicio": "2026-12-03T23:12:19.000Z",
+                "ultimo_evento": "2026-12-03T23:17:05.674Z",
+                "turno": "01a23e2e-1c22-7481-b135-3e69a486af7e",
+                "eventos": 21,
+                "ms_5": 286674,
+                "ms_15": 286674,
+                "ms_30": 286674,
+                "evento_id": "total-chat-com-testes-outros-20261203:01a23e2e-1c22-7481-b135-3e69a486af7e"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a26679-3334-7ef3-ae28-b45ad1b62860",
+                "criterio_atribuicao": "Pedido explícito de prioridade sem tela em todos os projetos, registro da orientação, documentação e encerramento dos PRs deste chat. Vínculos preservados aos 18 projetos cadastrados; Outros conserva o trabalho nas instruções globais e nos repositórios fora desse catálogo. Sem rateio.",
+                "fonte": "Metadados do coletor integral, pedidos deste chat e recibos de encerramento dos 22 PRs; conciliação direta, sem publicação no GitHub.",
+                "inicio": "2026-12-15T00:19:31.400Z",
+                "ultimo_evento": "2026-12-15T01:36:47.366Z",
+                "turno": "sem-tela-global:01a26679-3334-7ef3-ae28-b45ad1b62860:20261214",
+                "eventos": 295,
+                "ms_5": 3223762,
+                "ms_15": 3223762,
+                "ms_30": 3223762,
+                "evento_id": "horas-sem-tela-global:01a26679-3334-7ef3-ae28-b45ad1b62860:20261214"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a26679-3334-7ef3-ae28-b45ad1b62860",
+                "criterio_atribuicao": "Retomada solicitada por João para conferir pendências e conciliar as horas do chat. As operações desta retomada incidiram sobre o mesmo evento compartilhado e os mesmos 19 vínculos da conciliação anterior, confirmados nas fichas atuais. Sem inferir destino pela pasta e sem rateio.",
+                "fonte": "Metadados nativos documentados do turno concluído 01a2778c-20c1-7ad2-9124-43312202a16d; conciliados por Pessoa com as fontes atuais do SISTEMA, por código e sem tela.",
+                "inicio": "2026-12-15T02:33:23.321Z",
+                "ultimo_evento": "2026-12-15T02:55:28.224Z",
+                "turno": "codex:01a26679-3334-7ef3-ae28-b45ad1b62860:01a2778c-20c1-7ad2-9124-43312202a16d",
+                "eventos": 255,
+                "ms_5": 1324903,
+                "ms_15": 1324903,
+                "ms_30": 1324903,
+                "evento_id": "trabalho-d0712f77d144f7e8868af38ff687b6d0ebaea3b95089243e14fa86b5a94fc887"
+              },
+              {
+                "aplicativo_grupo": "ABNT NBR 15965 + DICASDEBIM + EBBIM Plug-ins para Loja + EBBIM Revit Ifc Exporter + EBBIM SketchUp Pro Ifc Exporter + EBBIM SketchUp Pro bsDD Classifier + ESCOLHA.EBBIM + LMS + LUTZ + MCD-ROSA + Outros + PR GUAÍRA SEPLAN + ROSA CLASH + RVT IFC Surface Area + Rosa + SISTEMA EBBIM + SKP IFC Surface Area + Testes MCP + WWW.EBBIM",
+                "sessao_arquivo": "codex:01a26679-3334-7ef3-ae28-b45ad1b62860",
+                "criterio_atribuicao": "Conciliação final e encerramento solicitados por João neste chat: aplicação técnica das horas, conferência dos registros e dos PRs cancelados e fechamento documental. Mantidos os mesmos vínculos comprovados da conciliação anterior, com 18 projetos e Outros; sem inferir objeto pela pasta, sem rateio.",
+                "fonte": "Eventos nativos deste chat posteriores ao corte anterior, incluindo os eventos já disponíveis do encerramento atual. Metadados e recibos locais preservados; nenhuma publicação no GitHub.",
+                "inicio": "2026-12-15T03:01:38.957Z",
+                "ultimo_evento": "2026-12-15T13:28:51.007Z",
+                "turno": "fechamento:01a26679-3334-7ef3-ae28-b45ad1b62860:20261215",
+                "eventos": 198,
+                "ms_5": 945450,
+                "ms_15": 945450,
+                "ms_30": 945450,
+                "evento_id": "horas-fechamento-chat:01a26679-3334-7ef3-ae28-b45ad1b62860:20261215"
+              }
+            ]
           },
-          "evidencia": "Base de esforço já aprovada no SISTEMA, identificada por aplicativoId e corte em .sistema/esforco-base.json. Novos intervalos, quando presentes, estão em .sistema/esforco-eventos.json; geração por .sistema/atualizar-esforco.cjs. Fontes detalhadas anteriores permanecem no SISTEMA. Autoria não comprovada permanece sem identificação."
+          "evidencia": "Base de esforço já aprovada no SISTEMA, identificada por aplicativoId e corte em .sistema/esforco-base.json. Novos intervalos, quando presentes, estão em .sistema/esforco-eventos.json; geração por .sistema/atualizar-esforco.cjs. Fontes detalhadas anteriores permanecem no SISTEMA. Autoria não comprovada permanece sem identificação. Fotografia de 2026-11-02T16:05:47.848Z já aplicada: histórico 2178a7d7-4234-4d8e-a51b-d3d9b7cdf776 (atual). Substituída pela fotografia cumulativa aprovada atual, corte 2026-12-15T13:28:51.007+00:00, sem somar horas. Original preservado no Git e no inventário conciliacao-datas-fontes-20261215."
         }
       ]
     }
